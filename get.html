@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Get Yaad Dhamaka</title>
+<meta name="description" content="Funny full-screen reminders with emojis and memes. For Windows, Android, iPhone, iPad and Mac.">
+<link rel="icon" href="thumb/1f4a3.webp">
+<style>
+@font-face { font-family: 'Baloo'; src: url('baloo.ttf'); font-weight: 400 800; font-display: swap; }
+:root { --paper: #eaf0fd; --text: #1d1147; --soft: #5b5283; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --paper: #130c2f; --text: #f1eeff; --soft: #b6add9; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 500 17px/1.4 'Baloo', 'Segoe UI', Roboto, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 28px 20px 48px; }
+h1, h2, p, ol { margin: 0; }
+header { display: flex; align-items: center; gap: 14px; }
+header img { width: 84px; height: 84px; flex: none; }
+h1 { font-size: clamp(34px, 7vw, 54px); font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+header p { font-size: 19px; color: var(--soft); margin-top: 4px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+.card { position: relative; overflow: hidden; isolation: isolate; border-radius: 26px; padding: 22px 24px 24px; background: var(--c); color: var(--i); display: flex; flex-direction: column; }
+.card::before { content: ''; position: absolute; z-index: -1; width: 2400px; height: 2400px; right: -1140px; top: -1130px; background: repeating-conic-gradient(var(--r) 0 11.25deg, transparent 0 22.5deg); }
+.card > img { width: 96px; height: 96px; float: right; margin: -6px -6px 0 8px; }
+.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+h2 { font-size: 29px; font-weight: 800; line-height: 1.05; }
+.top p { font-weight: 600; margin-top: 4px; }
+.top img { width: 96px; height: 96px; flex: none; margin: -8px -8px 0 0; }
+.badge { display: none; align-self: flex-start; background: var(--i); color: var(--c); font-weight: 800; font-size: 15px; border-radius: 99px; padding: 3px 12px 1px; margin-bottom: 8px; }
+.best .badge { display: block; }
+.go { display: inline-flex; align-items: center; justify-content: center; gap: 10px; align-self: flex-start; margin-top: 16px; min-height: 54px; padding: 10px 26px 8px; border-radius: 99px; background: var(--b); color: var(--bi); font-weight: 800; font-size: 20px; text-decoration: none; box-shadow: 0 5px 0 rgba(0, 0, 0, .28); }
+.go:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0, 0, 0, .28); }
+.go small { font-weight: 600; font-size: 15px; }
+a:focus-visible { outline: 3px solid var(--i); outline-offset: 3px; }
+ol { margin-top: 16px; padding-left: 22px; font-weight: 600; font-size: 16px; line-height: 1.35; }
+li + li { margin-top: 4px; }
+.wide { grid-column: 1 / -1; }
+footer { margin-top: 26px; color: var(--soft); font-size: 15px; }
+footer a { color: inherit; }
+@media (max-width: 720px) { .grid { grid-template-columns: minmax(0, 1fr); } .top img { width: 78px; height: 78px; } h2 { font-size: 26px; } header img { width: 64px; height: 64px; } }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="emoji/1f4a3.webp" alt=""><div><h1>Yaad Dhamaka</h1><p>Funny full-screen reminders with emojis and memes.</p></div></header>
+  <div class="grid" id="grid">
+    <section class="card" data-for="win" style="--c:#0a6cf0;--r:#0a5fd6;--i:#fff;--b:#ffd83d;--bi:#331a00">
+      <span class="badge">Best for this device</span>
+      <div class="top"><div><h2>Windows PC</h2><p>Pops up over everything, even when the app is closed.</p></div><img src="emoji/1f4bb.webp" alt=""></div>
+      <a class="go" href="https://github.com/yash-gameyogi/yaad-dhamaka/releases/latest/download/YaadDhamaka-Windows.zip">Download for Windows <small>66 MB</small></a>
+      <ol><li>Unzip the file.</li><li>Open the folder and double-click YaadDhamaka.exe.</li><li>If Windows shows a blue warning, click "More info", then "Run anyway".</li></ol>
+    </section>
+    <section class="card" data-for="android" style="--c:#04804a;--r:#037341;--i:#fff;--b:#ffd83d;--bi:#331a00">
+      <span class="badge">Best for this device</span>
+      <div class="top"><div><h2>Android phone or tablet</h2><p>Fills the screen over any app, even the lock screen.</p></div><img src="emoji/1f916.webp" alt=""></div>
+      <a class="go" href="https://github.com/yash-gameyogi/yaad-dhamaka/releases/latest/download/YaadDhamaka-Android.apk">Download for Android <small>67 MB</small></a>
+      <ol><li>Tap the downloaded file. Allow "install unknown apps" if the phone asks.</li><li>If the phone warns about an unknown app, choose "Install anyway".</li><li>Open the app and tap "Allow it".</li></ol>
+    </section>
+    <section class="card" data-for="web" style="--c:#5f22b8;--r:#551da7;--i:#fff;--b:#ffd83d;--bi:#331a00">
+      <span class="badge">Best for this device</span>
+      <div class="top"><div><h2>iPhone, iPad, Mac</h2><p>Runs in the browser. Shows reminders while it is open.</p></div><img src="emoji/1f680.webp" alt=""></div>
+      <a class="go" href="./">Open it now</a>
+      <ol><li>On iPhone or iPad, open it in Safari.</li><li>Tap Share, then "Add to Home Screen".</li><li>It then opens like an app and works with no internet.</li></ol>
+    </section>
+    <section class="card" style="--c:#ffc21a;--r:#ffb400;--i:#331a00;--b:#d9142b;--bi:#fff">
+      <div class="top"><div><h2>The whole project</h2><p>All three versions and the source code, in one zip.</p></div><img src="emoji/1f381.webp" alt=""></div>
+      <a class="go" href="https://github.com/yash-gameyogi/yaad-dhamaka/releases/latest/download/YaadDhamaka-Everything.zip">Download everything <small>200 MB</small></a>
+      <ol><li>Unzip the file.</li><li>README.txt inside explains every folder.</li></ol>
+    </section>
+  </div>
+  <footer>
+    <p>Everything you set up stays on your own device. Animated emojis are Noto Emoji by Google, CC BY 4.0. Font is Baloo Paaji 2 by Ek Type. Memes come from GIPHY and Tenor and belong to the people who made them.</p>
+  </footer>
+</main>
+<script>
+// Put the right choice for this device first
+(function () {
+  var ua = navigator.userAgent, ipad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+  var me = /Android/.test(ua) ? 'android' : /iPad|iPhone|iPod|Macintosh|CrOS|Linux/.test(ua) || ipad ? 'web' : /Windows/.test(ua) ? 'win' : '';
+  var card = document.querySelector('[data-for="' + me + '"]');
+  if (card) { card.classList.add('best'); document.getElementById('grid').prepend(card); }
+})();
+</script>
+</body>
+</html>
