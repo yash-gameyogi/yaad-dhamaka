@@ -1,0 +1,28 @@
+/* Built-in memes: id, name, how it moves by default, sticker, where it came from. Files are memes/<id>.webp */
+window.YD_MEMES = [
+  ['jallijiye', 'Jal Lijiye', 'swing', '1f4a7', 'tenor.com/view/6054742369820415437'],
+  ['fishglass', 'Fish in my glass', 'zoom', '1f41f', 'giphy.com/gifs/Bd22EXOTCRRhS'],
+  ['bottlecat', 'Big bottle cat', 'jelly', '1f4a7', 'giphy.com/gifs/uEP3Y1ygd1Rp0ApJju'],
+  ['chaipiyo', 'Chai piyo, biscuit khao', 'dance', '1f36a', 'giphy.com/gifs/ZU0YXhDF99XQYDPLPQ'],
+  ['oncemore', 'Once more!', 'jump', '1f44f', 'giphy.com/gifs/Jj8A3v9bmJp8Z8Ld5A'],
+  ['catstare', 'Suspicious cat', 'zoom', '1f440', 'giphy.com/gifs/BBNYBoYa5VwtO'],
+  ['jethastare', 'Jethalal is watching', 'shake', '1f9d0', 'giphy.com/gifs/xXNt5X3DOtkDnBx8dW'],
+  ['yoga', 'Me at yoga', 'jelly', '1f4aa', 'giphy.com/gifs/XBg7UE8PI2jcZT3MDP'],
+  ['dancecat', 'Dancing cat', 'disco', '1faa9', 'giphy.com/gifs/owjkiwz58Lmes'],
+  ['burgercat', 'Burger cat', 'jump', '1f354', 'giphy.com/gifs/l81k81N9znEqHYmtRz'],
+  ['hungrykitten', 'FEED ME', 'shake', '1f355', 'giphy.com/gifs/GsJ9XQD0iEcs7GhnJn'],
+  ['weirddog', 'What is this dog', 'dance', '1f463', 'giphy.com/gifs/8y7OUBqz3RyTfBKHrq'],
+  ['dogwalk', 'Walk like a boss', 'jump', '1f60e', 'giphy.com/gifs/aY0HxEaQ4W88ipbz1q'],
+  ['sickday', 'Sick day mood', 'swing', '1f912', 'giphy.com/gifs/rHPZfvgJ5hipSuKlYH'],
+  ['syringecat', 'Dawai? Never!', 'shake', '1f631', 'giphy.com/gifs/dyj7JdRkMA73xUbwD2'],
+  ['alocat', 'Alo?', 'shake', '2764_fe0f', 'giphy.com/gifs/PJ3HwdO7z2V4FqMZds'],
+  ['catcall', 'Incoming cat', 'swing', '1f48c', 'giphy.com/gifs/y0Ym94AbxEk6Tgbzwp'],
+  ['thisisfine', 'This is fine', 'jelly', '1f525', 'giphy.com/gifs/NTur7XlVDUdqM'],
+  ['capybara', 'Spa day', 'swing', '1f33f', 'giphy.com/gifs/AQpUsaKCRD9gA'],
+  ['typingcat', 'Me before 6 pm', 'shake', '1f4bb', 'giphy.com/gifs/JIX9t2j0ZTN9S'],
+  ['likhnapadega', 'Kuch na kuch likhna padega', 'flip', '1f389', 'giphy.com/gifs/V3bkSmyNMaXY5OMYzL'],
+  ['sleepypup', 'Sleepy pup', 'swing', '1f634', 'giphy.com/gifs/IRHqAfPUzrwsw'],
+  ['sighcat', 'One last scroll', 'jelly', '1f62a', 'giphy.com/gifs/MDyGPnAuefdNSePmbo'],
+  ['jethashock', 'Jethalal shocked', 'zoom', '1f631', 'giphy.com/gifs/qgcr4xCumRRqLyN6ia'],
+  ['shockcat', 'GASP', 'zoom', '1f92f', 'giphy.com/gifs/5i7umUqAOYYEw']
+];
